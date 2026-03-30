@@ -1,32 +1,33 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const androidstudioTheme = {
-  'root':
-      TextStyle(color: Color(0xffa9b7c6), backgroundColor: Color(0xff282b2e)),
-  'number': TextStyle(color: Color(0xff6897BB)),
-  'literal': TextStyle(color: Color(0xff6897BB)),
-  'symbol': TextStyle(color: Color(0xff6897BB)),
-  'bullet': TextStyle(color: Color(0xff6897BB)),
-  'keyword': TextStyle(color: Color(0xffcc7832)),
-  'selector-tag': TextStyle(color: Color(0xffcc7832)),
-  'deletion': TextStyle(color: Color(0xffcc7832)),
-  'variable': TextStyle(color: Color(0xff629755)),
-  'template-variable': TextStyle(color: Color(0xff629755)),
-  'link': TextStyle(color: Color(0xff629755)),
-  'comment': TextStyle(color: Color(0xff808080)),
-  'quote': TextStyle(color: Color(0xff808080)),
-  'meta': TextStyle(color: Color(0xffbbb529)),
-  'string': TextStyle(color: Color(0xff6A8759)),
-  'attribute': TextStyle(color: Color(0xff6A8759)),
-  'addition': TextStyle(color: Color(0xff6A8759)),
-  'section': TextStyle(color: Color(0xffffc66d)),
-  'title': TextStyle(color: Color(0xffffc66d)),
-  'type': TextStyle(color: Color(0xffffc66d)),
-  'name': TextStyle(color: Color(0xffe8bf6a)),
-  'selector-id': TextStyle(color: Color(0xffe8bf6a)),
-  'selector-class': TextStyle(color: Color(0xffe8bf6a)),
-  'emphasis': TextStyle(fontStyle: FontStyle.italic),
-  'strong': TextStyle(fontWeight: FontWeight.bold),
+/// Highlight.js theme map for the `androidstudio` theme.
+const androidstudioTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#a9b7c6', backgroundColor: '#282b2e'),
+  'addition': HljsStyle(color: '#6a8759'),
+  'attribute': HljsStyle(color: '#6a8759'),
+  'bullet': HljsStyle(color: '#6897bb'),
+  'comment': HljsStyle(color: '#808080'),
+  'deletion': HljsStyle(color: '#cc7832'),
+  'emphasis': HljsStyle(italic: true),
+  'keyword': HljsStyle(color: '#cc7832'),
+  'link': HljsStyle(color: '#629755'),
+  'literal': HljsStyle(color: '#6897bb'),
+  'meta': HljsStyle(color: '#bbb529'),
+  'name': HljsStyle(color: '#e8bf6a'),
+  'number': HljsStyle(color: '#6897bb'),
+  'quote': HljsStyle(color: '#808080'),
+  'section': HljsStyle(color: '#ffc66d'),
+  'selector-class': HljsStyle(color: '#e8bf6a'),
+  'selector-id': HljsStyle(color: '#e8bf6a'),
+  'selector-tag': HljsStyle(color: '#cc7832'),
+  'string': HljsStyle(color: '#6a8759'),
+  'strong': HljsStyle(bold: true),
+  'symbol': HljsStyle(color: '#6897bb'),
+  'template-variable': HljsStyle(color: '#629755'),
+  'title': HljsStyle(color: '#ffc66d'),
+  'type': HljsStyle(color: '#ffc66d'),
+  'variable': HljsStyle(color: '#629755'),
 };

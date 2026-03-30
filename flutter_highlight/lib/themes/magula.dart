@@ -1,37 +1,37 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const magulaTheme = {
-  'root':
-      TextStyle(backgroundColor: Color(0xfff4f4f4), color: Color(0xff000000)),
-  'subst': TextStyle(color: Color(0xff000000)),
-  'string': TextStyle(color: Color(0xff005500)),
-  'title': TextStyle(color: Color(0xff000080), fontWeight: FontWeight.bold),
-  'symbol': TextStyle(color: Color(0xff005500)),
-  'bullet': TextStyle(color: Color(0xff005500)),
-  'attribute': TextStyle(color: Color(0xff005500)),
-  'addition': TextStyle(color: Color(0xff005500)),
-  'variable': TextStyle(color: Color(0xff005500)),
-  'template-tag': TextStyle(color: Color(0xff005500)),
-  'template-variable': TextStyle(color: Color(0xff005500)),
-  'comment': TextStyle(color: Color(0xff777777)),
-  'quote': TextStyle(color: Color(0xff777777)),
-  'number': TextStyle(color: Color(0xff880000)),
-  'regexp': TextStyle(color: Color(0xff880000)),
-  'literal': TextStyle(color: Color(0xff880000)),
-  'type': TextStyle(color: Color(0xff880000)),
-  'link': TextStyle(color: Color(0xff880000)),
-  'deletion': TextStyle(color: Color(0xff0000ee)),
-  'meta': TextStyle(color: Color(0xff0000ee)),
-  'keyword': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'selector-tag':
-      TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'doctag': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'section': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'built_in': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'tag': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'name': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'emphasis': TextStyle(fontStyle: FontStyle.italic),
-  'strong': TextStyle(fontWeight: FontWeight.bold),
+/// Highlight.js theme map for the `magula` theme.
+const magulaTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#000000', backgroundColor: '#f4f4f4'),
+  'addition': HljsStyle(color: '#005500'),
+  'attribute': HljsStyle(color: '#005500'),
+  'built_in': HljsStyle(color: '#000080', bold: true),
+  'bullet': HljsStyle(color: '#005500'),
+  'comment': HljsStyle(color: '#777777'),
+  'deletion': HljsStyle(color: '#0000ee'),
+  'doctag': HljsStyle(color: '#000080', bold: true),
+  'emphasis': HljsStyle(italic: true),
+  'keyword': HljsStyle(color: '#000080', bold: true),
+  'link': HljsStyle(color: '#880000'),
+  'literal': HljsStyle(color: '#880000'),
+  'meta': HljsStyle(color: '#0000ee'),
+  'name': HljsStyle(color: '#000080', bold: true),
+  'number': HljsStyle(color: '#880000'),
+  'quote': HljsStyle(color: '#777777'),
+  'regexp': HljsStyle(color: '#880000'),
+  'section': HljsStyle(color: '#000080', bold: true),
+  'selector-tag': HljsStyle(color: '#000080', bold: true),
+  'string': HljsStyle(color: '#005500'),
+  'strong': HljsStyle(bold: true),
+  'subst': HljsStyle(color: '#000000'),
+  'symbol': HljsStyle(color: '#005500'),
+  'tag': HljsStyle(color: '#000080', bold: true),
+  'template-tag': HljsStyle(color: '#005500'),
+  'template-variable': HljsStyle(color: '#005500'),
+  'title': HljsStyle(color: '#000080', bold: true),
+  'type': HljsStyle(color: '#880000'),
+  'variable': HljsStyle(color: '#005500'),
 };

@@ -1,48 +1,50 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const ideaTheme = {
-  'root':
-      TextStyle(color: Color(0xff000000), backgroundColor: Color(0xffffffff)),
-  'subst': TextStyle(fontWeight: FontWeight.normal, color: Color(0xff000000)),
-  'title': TextStyle(fontWeight: FontWeight.normal, color: Color(0xff000000)),
-  'comment': TextStyle(color: Color(0xff808080), fontStyle: FontStyle.italic),
-  'quote': TextStyle(color: Color(0xff808080), fontStyle: FontStyle.italic),
-  'meta': TextStyle(color: Color(0xff808000)),
-  'tag': TextStyle(backgroundColor: Color(0xffefefef)),
-  'section': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'name': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'literal': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'keyword': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'selector-tag':
-      TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'type': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'selector-id':
-      TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'selector-class':
-      TextStyle(fontWeight: FontWeight.bold, color: Color(0xff000080)),
-  'attribute': TextStyle(fontWeight: FontWeight.bold, color: Color(0xff0000ff)),
-  'number': TextStyle(fontWeight: FontWeight.normal, color: Color(0xff0000ff)),
-  'regexp': TextStyle(fontWeight: FontWeight.normal, color: Color(0xff0000ff)),
-  'link': TextStyle(fontWeight: FontWeight.normal, color: Color(0xff0000ff)),
-  'string': TextStyle(color: Color(0xff008000), fontWeight: FontWeight.bold),
-  'symbol': TextStyle(
-      color: Color(0xff000000),
-      backgroundColor: Color(0xffd0eded),
-      fontStyle: FontStyle.italic),
-  'bullet': TextStyle(
-      color: Color(0xff000000),
-      backgroundColor: Color(0xffd0eded),
-      fontStyle: FontStyle.italic),
-  'formula': TextStyle(
-      color: Color(0xff000000),
-      backgroundColor: Color(0xffd0eded),
-      fontStyle: FontStyle.italic),
-  'variable': TextStyle(color: Color(0xff660e7a)),
-  'template-variable': TextStyle(color: Color(0xff660e7a)),
-  'addition': TextStyle(backgroundColor: Color(0xffbaeeba)),
-  'deletion': TextStyle(backgroundColor: Color(0xffffc8bd)),
-  'emphasis': TextStyle(fontStyle: FontStyle.italic),
-  'strong': TextStyle(fontWeight: FontWeight.bold),
+/// Highlight.js theme map for the `idea` theme.
+const ideaTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#000000', backgroundColor: '#ffffff'),
+  'addition': HljsStyle(backgroundColor: '#baeeba'),
+  'attribute': HljsStyle(color: '#0000ff', bold: true),
+  'bullet': HljsStyle(
+    color: '#000000',
+    backgroundColor: '#d0eded',
+    italic: true,
+  ),
+  'comment': HljsStyle(color: '#808080', italic: true),
+  'deletion': HljsStyle(backgroundColor: '#ffc8bd'),
+  'doctag': HljsStyle(underline: true),
+  'emphasis': HljsStyle(italic: true),
+  'formula': HljsStyle(
+    color: '#000000',
+    backgroundColor: '#d0eded',
+    italic: true,
+  ),
+  'keyword': HljsStyle(color: '#000080', bold: true),
+  'link': HljsStyle(color: '#0000ff'),
+  'literal': HljsStyle(color: '#000080', bold: true),
+  'meta': HljsStyle(color: '#808000'),
+  'name': HljsStyle(color: '#000080', bold: true),
+  'number': HljsStyle(color: '#0000ff'),
+  'quote': HljsStyle(color: '#808080', italic: true),
+  'regexp': HljsStyle(color: '#0000ff'),
+  'section': HljsStyle(color: '#000080', bold: true),
+  'selector-class': HljsStyle(color: '#000080', bold: true),
+  'selector-id': HljsStyle(color: '#000080', bold: true),
+  'selector-tag': HljsStyle(color: '#000080', bold: true),
+  'string': HljsStyle(color: '#008000', bold: true),
+  'strong': HljsStyle(bold: true),
+  'subst': HljsStyle(color: '#000000'),
+  'symbol': HljsStyle(
+    color: '#000000',
+    backgroundColor: '#d0eded',
+    italic: true,
+  ),
+  'tag': HljsStyle(backgroundColor: '#efefef'),
+  'template-variable': HljsStyle(color: '#660e7a'),
+  'title': HljsStyle(color: '#000000'),
+  'type': HljsStyle(color: '#000080', bold: true),
+  'variable': HljsStyle(color: '#660e7a'),
 };

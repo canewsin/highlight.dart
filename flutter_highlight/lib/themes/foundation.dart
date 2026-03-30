@@ -1,36 +1,37 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const foundationTheme = {
-  'root':
-      TextStyle(backgroundColor: Color(0xffeeeeee), color: Color(0xff000000)),
-  'link': TextStyle(color: Color(0xff007700)),
-  'emphasis': TextStyle(color: Color(0xff007700), fontStyle: FontStyle.italic),
-  'attribute': TextStyle(color: Color(0xff007700)),
-  'addition': TextStyle(color: Color(0xff007700)),
-  'strong': TextStyle(color: Color(0xffdd1144), fontWeight: FontWeight.bold),
-  'string': TextStyle(color: Color(0xffdd1144)),
-  'deletion': TextStyle(color: Color(0xffdd1144)),
-  'quote': TextStyle(color: Color(0xff999988), fontStyle: FontStyle.italic),
-  'comment': TextStyle(color: Color(0xff999988), fontStyle: FontStyle.italic),
-  'section': TextStyle(color: Color(0xff990000)),
-  'title': TextStyle(color: Color(0xff990000)),
-  'type': TextStyle(color: Color(0xff445588)),
-  'variable': TextStyle(color: Color(0xff336699)),
-  'template-variable': TextStyle(color: Color(0xff336699)),
-  'bullet': TextStyle(color: Color(0xff997700)),
-  'meta': TextStyle(color: Color(0xff3344bb)),
-  'code': TextStyle(color: Color(0xff009999)),
-  'number': TextStyle(color: Color(0xff009999)),
-  'literal': TextStyle(color: Color(0xff009999)),
-  'keyword': TextStyle(color: Color(0xff009999)),
-  'selector-tag': TextStyle(color: Color(0xff009999)),
-  'regexp':
-      TextStyle(backgroundColor: Color(0xfffff0ff), color: Color(0xff880088)),
-  'symbol': TextStyle(color: Color(0xff990073)),
-  'tag': TextStyle(color: Color(0xff007700)),
-  'name': TextStyle(color: Color(0xff007700)),
-  'selector-id': TextStyle(color: Color(0xff007700)),
-  'selector-class': TextStyle(color: Color(0xff007700)),
+/// Highlight.js theme map for the `foundation` theme.
+const foundationTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#000000', backgroundColor: '#eeeeee'),
+  'addition': HljsStyle(color: '#007700'),
+  'attribute': HljsStyle(color: '#007700'),
+  'bullet': HljsStyle(color: '#997700'),
+  'code': HljsStyle(color: '#009999'),
+  'comment': HljsStyle(color: '#999988', italic: true),
+  'deletion': HljsStyle(color: '#dd1144'),
+  'emphasis': HljsStyle(color: '#007700', italic: true),
+  'keyword': HljsStyle(color: '#009999'),
+  'link': HljsStyle(color: '#007700'),
+  'literal': HljsStyle(color: '#009999'),
+  'meta': HljsStyle(color: '#3344bb'),
+  'name': HljsStyle(color: '#007700'),
+  'number': HljsStyle(color: '#009999'),
+  'quote': HljsStyle(color: '#999988', italic: true),
+  'regexp': HljsStyle(color: '#880088', backgroundColor: '#fff0ff'),
+  'section': HljsStyle(color: '#990000'),
+  'selector-class': HljsStyle(color: '#007700'),
+  'selector-id': HljsStyle(color: '#007700'),
+  'selector-tag': HljsStyle(color: '#009999'),
+  'string': HljsStyle(color: '#dd1144'),
+  'strong': HljsStyle(color: '#dd1144', bold: true),
+  'symbol': HljsStyle(color: '#990073'),
+  'tag': HljsStyle(color: '#007700'),
+  'template-variable': HljsStyle(color: '#336699'),
+  'title': HljsStyle(color: '#990000'),
+  'title.class': HljsStyle(color: '#445588'),
+  'type': HljsStyle(color: '#445588'),
+  'variable': HljsStyle(color: '#336699'),
 };

@@ -1,34 +1,33 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const darkTheme = {
-  'root':
-      TextStyle(backgroundColor: Color(0xff444444), color: Color(0xffdddddd)),
-  'keyword': TextStyle(color: Color(0xffffffff), fontWeight: FontWeight.bold),
-  'selector-tag':
-      TextStyle(color: Color(0xffffffff), fontWeight: FontWeight.bold),
-  'literal': TextStyle(color: Color(0xffffffff), fontWeight: FontWeight.bold),
-  'section': TextStyle(color: Color(0xffffffff), fontWeight: FontWeight.bold),
-  'link': TextStyle(color: Color(0xffffffff)),
-  'subst': TextStyle(color: Color(0xffdddddd)),
-  'string': TextStyle(color: Color(0xffdd8888)),
-  'title': TextStyle(color: Color(0xffdd8888), fontWeight: FontWeight.bold),
-  'name': TextStyle(color: Color(0xffdd8888), fontWeight: FontWeight.bold),
-  'type': TextStyle(color: Color(0xffdd8888), fontWeight: FontWeight.bold),
-  'attribute': TextStyle(color: Color(0xffdd8888)),
-  'symbol': TextStyle(color: Color(0xffdd8888)),
-  'bullet': TextStyle(color: Color(0xffdd8888)),
-  'built_in': TextStyle(color: Color(0xffdd8888)),
-  'addition': TextStyle(color: Color(0xffdd8888)),
-  'variable': TextStyle(color: Color(0xffdd8888)),
-  'template-tag': TextStyle(color: Color(0xffdd8888)),
-  'template-variable': TextStyle(color: Color(0xffdd8888)),
-  'comment': TextStyle(color: Color(0xff777777)),
-  'quote': TextStyle(color: Color(0xff777777)),
-  'deletion': TextStyle(color: Color(0xff777777)),
-  'meta': TextStyle(color: Color(0xff777777)),
-  'doctag': TextStyle(fontWeight: FontWeight.bold),
-  'strong': TextStyle(fontWeight: FontWeight.bold),
-  'emphasis': TextStyle(fontStyle: FontStyle.italic),
+/// Highlight.js theme map for the `dark` theme.
+const darkTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#dddddd', backgroundColor: '#303030'),
+  'addition': HljsStyle(color: '#dd8888'),
+  'attribute': HljsStyle(color: '#dd8888'),
+  'built_in': HljsStyle(color: '#dd8888'),
+  'bullet': HljsStyle(color: '#dd8888'),
+  'comment': HljsStyle(color: '#979797'),
+  'deletion': HljsStyle(color: '#979797'),
+  'doctag': HljsStyle(bold: true),
+  'emphasis': HljsStyle(italic: true),
+  'keyword': HljsStyle(color: '#ffffff', bold: true),
+  'link': HljsStyle(color: '#ffffff'),
+  'literal': HljsStyle(color: '#ffffff', bold: true),
+  'meta': HljsStyle(color: '#979797'),
+  'name': HljsStyle(color: '#dd8888', bold: true),
+  'quote': HljsStyle(color: '#979797'),
+  'section': HljsStyle(color: '#ffffff', bold: true),
+  'selector-tag': HljsStyle(color: '#ffffff', bold: true),
+  'string': HljsStyle(color: '#dd8888'),
+  'strong': HljsStyle(bold: true),
+  'symbol': HljsStyle(color: '#dd8888'),
+  'template-tag': HljsStyle(color: '#dd8888'),
+  'template-variable': HljsStyle(color: '#dd8888'),
+  'title': HljsStyle(color: '#dd8888', bold: true),
+  'type': HljsStyle(color: '#dd8888', bold: true),
+  'variable': HljsStyle(color: '#dd8888'),
 };

@@ -1,37 +1,36 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const grayscaleTheme = {
-  'root':
-      TextStyle(color: Color(0xff333333), backgroundColor: Color(0xffffffff)),
-  'comment': TextStyle(color: Color(0xff777777), fontStyle: FontStyle.italic),
-  'quote': TextStyle(color: Color(0xff777777), fontStyle: FontStyle.italic),
-  'keyword': TextStyle(color: Color(0xff333333), fontWeight: FontWeight.bold),
-  'selector-tag':
-      TextStyle(color: Color(0xff333333), fontWeight: FontWeight.bold),
-  'subst': TextStyle(color: Color(0xff333333), fontWeight: FontWeight.normal),
-  'number': TextStyle(color: Color(0xff777777)),
-  'literal': TextStyle(color: Color(0xff777777)),
-  'string': TextStyle(color: Color(0xff333333)),
-  'doctag': TextStyle(color: Color(0xff333333)),
-  'formula': TextStyle(color: Color(0xff333333)),
-  'title': TextStyle(color: Color(0xff000000), fontWeight: FontWeight.bold),
-  'section': TextStyle(color: Color(0xff000000), fontWeight: FontWeight.bold),
-  'selector-id':
-      TextStyle(color: Color(0xff000000), fontWeight: FontWeight.bold),
-  'type': TextStyle(color: Color(0xff333333), fontWeight: FontWeight.bold),
-  'name': TextStyle(color: Color(0xff333333), fontWeight: FontWeight.bold),
-  'tag': TextStyle(color: Color(0xff333333)),
-  'regexp': TextStyle(color: Color(0xff333333)),
-  'symbol': TextStyle(color: Color(0xff000000)),
-  'bullet': TextStyle(color: Color(0xff000000)),
-  'link': TextStyle(color: Color(0xff000000)),
-  'built_in': TextStyle(color: Color(0xff000000)),
-  'builtin-name': TextStyle(color: Color(0xff000000)),
-  'meta': TextStyle(color: Color(0xff999999), fontWeight: FontWeight.bold),
-  'deletion': TextStyle(color: Color(0xffffffff)),
-  'addition': TextStyle(color: Color(0xff000000)),
-  'emphasis': TextStyle(fontStyle: FontStyle.italic),
-  'strong': TextStyle(fontWeight: FontWeight.bold),
+/// Highlight.js theme map for the `grayscale` theme.
+const grayscaleTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#333333', backgroundColor: '#ffffff'),
+  'addition': HljsStyle(color: '#000000'),
+  'built_in': HljsStyle(color: '#000000', underline: true),
+  'bullet': HljsStyle(color: '#000000'),
+  'comment': HljsStyle(color: '#777777', italic: true),
+  'deletion': HljsStyle(color: '#ffffff'),
+  'doctag': HljsStyle(color: '#333333'),
+  'emphasis': HljsStyle(italic: true),
+  'formula': HljsStyle(color: '#333333'),
+  'keyword': HljsStyle(color: '#333333', bold: true),
+  'link': HljsStyle(color: '#000000'),
+  'literal': HljsStyle(color: '#777777'),
+  'meta': HljsStyle(color: '#999999', bold: true),
+  'name': HljsStyle(color: '#333333', bold: true),
+  'number': HljsStyle(color: '#777777'),
+  'quote': HljsStyle(color: '#777777', italic: true),
+  'regexp': HljsStyle(color: '#333333'),
+  'section': HljsStyle(color: '#000000', bold: true),
+  'selector-id': HljsStyle(color: '#000000', bold: true),
+  'selector-tag': HljsStyle(color: '#333333', bold: true),
+  'string': HljsStyle(color: '#333333'),
+  'strong': HljsStyle(bold: true),
+  'subst': HljsStyle(color: '#333333'),
+  'symbol': HljsStyle(color: '#000000'),
+  'tag': HljsStyle(color: '#333333'),
+  'title': HljsStyle(color: '#000000', bold: true),
+  'title.class': HljsStyle(color: '#333333', bold: true),
+  'type': HljsStyle(color: '#333333', bold: true),
 };

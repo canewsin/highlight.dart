@@ -1,41 +1,43 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+// GENERATED CODE - DO NOT MODIFY BY HAND.
+// ignore_for_file: file_names, non_constant_identifier_names
 
-import 'package:flutter/painting.dart';
+import 'package:highlight/highlight_core.dart' show HljsStyle;
 
-const sunburstTheme = {
-  'root':
-      TextStyle(backgroundColor: Color(0xff000000), color: Color(0xfff8f8f8)),
-  'comment': TextStyle(color: Color(0xffaeaeae), fontStyle: FontStyle.italic),
-  'quote': TextStyle(color: Color(0xffaeaeae), fontStyle: FontStyle.italic),
-  'keyword': TextStyle(color: Color(0xffe28964)),
-  'selector-tag': TextStyle(color: Color(0xffe28964)),
-  'type': TextStyle(color: Color(0xffe28964)),
-  'string': TextStyle(color: Color(0xff65b042)),
-  'subst': TextStyle(color: Color(0xffdaefa3)),
-  'regexp': TextStyle(color: Color(0xffe9c062)),
-  'link': TextStyle(color: Color(0xffe9c062)),
-  'title': TextStyle(color: Color(0xff89bdff)),
-  'section': TextStyle(color: Color(0xff89bdff)),
-  'tag': TextStyle(color: Color(0xff89bdff)),
-  'name': TextStyle(color: Color(0xff89bdff)),
-  'symbol': TextStyle(color: Color(0xff3387cc)),
-  'bullet': TextStyle(color: Color(0xff3387cc)),
-  'number': TextStyle(color: Color(0xff3387cc)),
-  'params': TextStyle(color: Color(0xff3e87e3)),
-  'variable': TextStyle(color: Color(0xff3e87e3)),
-  'template-variable': TextStyle(color: Color(0xff3e87e3)),
-  'attribute': TextStyle(color: Color(0xffcda869)),
-  'meta': TextStyle(color: Color(0xff8996a8)),
-  'formula': TextStyle(
-      backgroundColor: Color(0xff0e2231),
-      color: Color(0xfff8f8f8),
-      fontStyle: FontStyle.italic),
-  'addition':
-      TextStyle(backgroundColor: Color(0xff253b22), color: Color(0xfff8f8f8)),
-  'deletion':
-      TextStyle(backgroundColor: Color(0xff420e09), color: Color(0xfff8f8f8)),
-  'selector-class': TextStyle(color: Color(0xff9b703f)),
-  'selector-id': TextStyle(color: Color(0xff8b98ab)),
-  'emphasis': TextStyle(fontStyle: FontStyle.italic),
-  'strong': TextStyle(fontWeight: FontWeight.bold),
+/// Highlight.js theme map for the `sunburst` theme.
+const sunburstTheme = <String, HljsStyle>{
+  'root': HljsStyle(color: '#f8f8f8', backgroundColor: '#000000'),
+  'addition': HljsStyle(color: '#f8f8f8', backgroundColor: '#253b22'),
+  'attribute': HljsStyle(color: '#cda869'),
+  'bullet': HljsStyle(color: '#3387cc'),
+  'comment': HljsStyle(color: '#aeaeae', italic: true),
+  'deletion': HljsStyle(color: '#f8f8f8', backgroundColor: '#420e09'),
+  'doctag': HljsStyle(underline: true),
+  'emphasis': HljsStyle(italic: true),
+  'formula': HljsStyle(
+    color: '#f8f8f8',
+    backgroundColor: '#0e2231',
+    italic: true,
+  ),
+  'keyword': HljsStyle(color: '#e28964'),
+  'link': HljsStyle(color: '#e9c062'),
+  'meta': HljsStyle(color: '#8996a8'),
+  'name': HljsStyle(color: '#89bdff'),
+  'number': HljsStyle(color: '#3387cc'),
+  'params': HljsStyle(color: '#3e87e3'),
+  'quote': HljsStyle(color: '#aeaeae', italic: true),
+  'regexp': HljsStyle(color: '#e9c062'),
+  'section': HljsStyle(color: '#89bdff'),
+  'selector-class': HljsStyle(color: '#9b703f'),
+  'selector-id': HljsStyle(color: '#8b98ab'),
+  'selector-tag': HljsStyle(color: '#e28964'),
+  'string': HljsStyle(color: '#65b042'),
+  'strong': HljsStyle(bold: true),
+  'subst': HljsStyle(color: '#daefa3'),
+  'symbol': HljsStyle(color: '#3387cc'),
+  'tag': HljsStyle(color: '#89bdff'),
+  'template-variable': HljsStyle(color: '#3e87e3'),
+  'title': HljsStyle(color: '#89bdff'),
+  'title.class': HljsStyle(underline: true),
+  'type': HljsStyle(color: '#e28964'),
+  'variable': HljsStyle(color: '#3e87e3'),
 };
